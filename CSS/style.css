@@ -1,0 +1,318 @@
+/*  general styling   */
+body
+{
+    background-color: #F5F5F5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+/*nav bar styling */
+nav .navbar-nav .nav-link.active,
+nav .navbar-nav .nav-link.show
+{
+    position: relative;
+}
+
+
+nav .navbar-nav .nav-link.active::after
+{
+position: absolute;
+    content: '';
+    width: 90%;
+    height: 2px;
+    background-color: #fff;
+    left: 0;
+    bottom: -5px;
+    transition: all 0.3s ease-in-out;
+}
+.navbar-nav .nav-link{
+    color: #fff;
+   font-size: 20px;
+   font-weight: 600;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+/*end of nav bar styling */
+/*  home section styling  */
+#home
+{
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+}
+#home::before
+{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+    
+#home h1
+{
+    font-size: 4.5rem;
+    font-weight: 600;
+    position: relative;
+}
+#home h2
+{
+    position: relative;
+    font-size: 2rem;
+    
+}
+#home h2::after
+{
+    content: '|';
+    animation: Typing 3s  infinite alternate;
+   
+}
+@keyframes Typing {
+    0%{
+        content: 'P|';
+
+
+    }
+    5%{
+        content: 'PH|';
+    }
+     10%{
+        content: 'PHO|';
+
+    }
+    15%{
+        content: 'PHOT|';
+
+    }
+
+    20%{
+        content: 'PHOTO|';
+
+    }
+    25%{
+        content: 'PHOTOG|';
+
+    }
+    30%{
+        content: 'PHOTOGR|';
+
+    }
+    35%{
+        content: 'PHOTOGRA|';
+
+    }
+    40%{
+        content: 'PHOTOGRAP|';
+
+    }
+    45%{
+        content: 'PHOTOGRAPH|';
+
+    }
+    50%{
+        content: 'PHOTOGRAPHE|';
+    }
+    
+    55%{
+        content: 'PHOTOGRAPHER|';
+        
+    }
+    60%{
+        content: 'PHOTOGRAP|';
+    }
+    65%{
+        content: 'PHOTOGRA|';
+    }
+    70%{
+        content: 'PHOTOGR|';
+        
+    }
+    75%{
+        content: 'PHOTOG|';
+        
+    }
+    80%{
+        content: 'PHOTO|';
+        
+    }
+    85%{
+        content: 'PHOT|';
+        
+    }
+    90%{
+        content: 'PHO|';
+    }
+    95%{
+        content: 'PH|';
+        
+    }
+    98%{
+        content: 'P|';
+        
+    }
+    100%{   
+        content: '|';
+        
+    }
+    
+}
+/*end of home section styling */
+/*start of About section styling */
+
+#about .box-shadow-full
+{
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    background-color: #fff;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+}
+#about .box-shadow-full .about-info .title
+{
+    font-weight: 600;
+    color: #1e1e1e;
+    font-size: 1.3rem;
+}
+#about .box-shadow-full .skill .title
+{
+    font-weight: 600;
+    color: #1e1e1e;
+    font-size: 1.2rem;
+}
+#about .box-shadow-full .about-me h5::after
+{
+    content: '';
+    width: 100px;
+    height: 4px;
+    background-color: #0078FF;
+    display: block;
+    margin-top: 10px;
+
+}
+
+/*end of About section styling */
+/*start of Portfolio Services styling */
+#services h1
+{
+    font-size:3rem;
+    font-weight: bold;
+    color: #1E1E1E;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+#services  .logo p
+{
+    font-weight: 400;
+    font-size: 1rem;
+    color:#4E4E4E;
+    text-align: center;
+    margin-bottom: 2rem;
+    position: relative;
+}
+#services .logo p::after
+{
+    content: '';
+    width: 50px;
+    height: 4px;
+    background-color: #0078FF;
+    display: block;
+    margin-top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    position: relative;
+    
+
+}
+#services .service-box
+{
+    background-color: #fff;
+    padding: 2.5rem 1.3rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+#services .service-box .ico-circle {
+    transition: all 500ms ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 100px;
+    font-size: 2rem;
+    border-radius: 50%;
+    line-height: 1.55;
+    margin: 0 auto;
+    text-align: center;
+    box-shadow: 0 0 0 10px #0078ff;
+    margin-bottom: 1rem;
+}
+#services .service-box .ico-circle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 10px #0078ff, 0 0 20px #0078ff, 0 0 30px #0078ff;
+    transition: all 500ms ease;
+    background-color: #0078ff;
+}
+
+
+
+/*end of services section styling */
+/*start of portofolio section styling */
+#portofolio h3
+{
+    font-size:3rem;
+    font-weight: bold;
+    color: #1E1E1E;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+#portofolio p
+{
+
+    font-weight: 400;
+    font-size: 1rem;
+    color:#4E4E4E;
+    text-align: center;
+    margin-bottom: 2rem;
+    position: relative;
+}
+#portofolio p::after
+{
+    content: '';
+    width: 50px;
+    height: 4px;
+    background-color: #0078FF;
+    display: block;
+    margin-top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    position: relative;
+    }
+#portofolio .work-content
+{
+    background-color: #fff;
+    height: 100px;
+}
+#portofolio .work-content .w-title , .w-more
+{
+    
+    margin-left: 20px;
+
+}
+#portofolio .work-content .w-title
+{
+    margin-top: 10px;
+}
+#portofolio .work-img img:hover
+{
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+    scale: 1.1;
+}
+/*end of portofolio section styling */
+
+    
